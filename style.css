@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Great+Vibes&display=swap');
+
+/* 🌷 Theme Colors */
+:root {
+  --primary: #98f5e1;     /* mint green */
+  --secondary: #e0f7f5;   /* light aqua */
+  --accent: #00bfa6;      /* teal */
+  --text-dark: #222;
+  --text-light: #444;
+  --white: #fff;
+}
+/* 🌸 Basic Styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--secondary);
+  color: var(--text-dark);
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 💖 Form Container */
+.form {
+  background: var(--white);
+  padding: 40px 35px;
+  border-radius: 25px;
+  box-shadow: 0 4px 15px rgba(231, 84, 128, 0.3);
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.form:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(231, 84, 128, 0.4);
+}
+
+/* 💌 Labels & Inputs */
+label {
+  display: block;
+  text-align: left;
+  font-weight: 500;
+  color: var(--accent);
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid var(--primary);
+  border-radius: 20px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+  background: #fff8fa;
+}
+
+input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 8px rgba(231, 84, 128, 0.4);
+}
+
+/* ✨ Form Groups */
+.email, .password {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+/* 🌺 Button */
+#submit-btn {
+  background: var(--accent);
+  color: var(--white);
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: 0.4s ease;
+  width: 100%;
+}
+
+#submit-btn:hover {
+  background: var(--primary);
+  box-shadow: 0 0 10px var(--accent);
+  transform: translateY(-2px);
+}
